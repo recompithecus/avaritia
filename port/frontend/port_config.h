@@ -116,6 +116,9 @@ typedef struct PortConfig {
     int hudMode;      // PORT_HUD_*: the gameplay HUD shown or hidden
     // [audio]
     int volume; // percent, 0 = muted
+    int musicVolume; // percent of the music players' level, 0 = no music
+    int effectsVolume; // percent of the sound effects' level (everything that is not music)
+    bool mono; // both speakers play the mix of left and right
     // [input]
     int touchControls;
     int touchOpacity; // percent
